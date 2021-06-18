@@ -5,8 +5,8 @@
 
 ***
 
-<img src="https://i.ibb.co/CPMH1fm/1.png" width="590" height="880" alt="1" border="0">
-<img src="https://i.ibb.co/5crtSjs/2.png" width="590" height="880" alt="2" border="0">
+<img src="https://i.ibb.co/CPMH1fm/1.png" width="800" height="1100" alt="1" border="0">
+<img src="https://i.ibb.co/5crtSjs/2.png" width="800" height="1100" alt="2" border="0">
 
 ***
 
